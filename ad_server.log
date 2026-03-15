@@ -1,0 +1,11 @@
+Mar 08 14:40:32 Raspberry systemd[1]: Started ad_server.service - Ad System Flask Server.
+Mar 08 14:40:33 Raspberry python[3284]:  * Serving Flask app 'app'
+Mar 08 14:40:33 Raspberry python[3284]:  * Debug mode: on
+Mar 08 14:40:33 Raspberry python[3284]: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+Mar 08 14:40:33 Raspberry python[3284]:  * Running on all addresses (0.0.0.0)
+Mar 08 14:40:33 Raspberry python[3284]:  * Running on http://127.0.0.1:5000
+Mar 08 14:40:33 Raspberry python[3284]:  * Running on http://192.168.43.96:5000
+Mar 08 14:40:33 Raspberry python[3284]: Press CTRL+C to quit
+Mar 08 14:40:33 Raspberry python[3284]:  * Restarting with stat
+Mar 08 14:40:34 Raspberry python[3295]:  * Debugger is active!
+Mar 08 14:40:34 Raspberry python[3295]:  * Debugger PIN: 543-902-375

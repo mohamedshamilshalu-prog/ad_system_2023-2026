@@ -1,0 +1,13 @@
+[Unit]
+Description=Ad System PIR Sensor Service
+After=network.target
+
+[Service]
+User=raspberry
+WorkingDirectory=/home/raspberry/ad_system
+Environment="PATH=/home/raspberry/ad_system/venv/bin"
+ExecStart=/home/raspberry/ad_system/venv/bin/python pir_service.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
